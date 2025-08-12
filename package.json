@@ -1,0 +1,13 @@
+{
+  "name": "realtime-market-widgets",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "examples/*",
+    "server"
+  ],
+  "scripts": {
+    "build": "npm -w packages/market-widgets run build && npm -w examples/web-demo run build",
+    "dev": "npm -w examples/web-demo run dev"
+  }
+}

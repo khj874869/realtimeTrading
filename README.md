@@ -9,6 +9,10 @@
 
 ## 폴더 구조
 ```
+
+### News proxy security
+
+The proxy only accepts HTTPS feeds whose exact host is listed in `RSS_ALLOWED_HOSTS`. Configure browser origins with `CORS_ORIGINS`; both variables accept comma-separated values. Redirects, oversized responses, slow upstreams, and local/arbitrary hosts are rejected to prevent SSRF and resource exhaustion.
 realtime-market-widgets/
 ├─ packages/
 │  └─ market-widgets/        # 재사용 가능한 React 라이브러리 (컴포넌트 & 데이터소스)

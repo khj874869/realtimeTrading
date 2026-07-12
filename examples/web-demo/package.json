@@ -15,6 +15,7 @@
     "market-widgets": "file:../../packages/market-widgets"
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
     "@types/react": "^18.2.79",
     "@types/react-dom": "^18.2.25",
     "autoprefixer": "^10.4.18",

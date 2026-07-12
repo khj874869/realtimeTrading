@@ -8,6 +8,8 @@
   ],
   "scripts": {
     "build": "npm -w packages/market-widgets run build && npm -w examples/web-demo run build",
-    "dev": "npm -w examples/web-demo run dev"
+    "dev": "npm -w examples/web-demo run dev",
+    "typecheck": "npm -w server run typecheck && npm run build",
+    "test": "npm -w server run test"
   }
 }

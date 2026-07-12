@@ -4,11 +4,21 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch news-proxy.ts"
+    "dev": "tsx watch news-proxy.ts",
+    "start": "tsx news-proxy.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc --outDir .test-dist --incremental false && node --test .test-dist/news-proxy.test.js"
   },
   "dependencies": {
     "node-fetch": "^3.3.2",
     "express": "^4.19.2",
     "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.18",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3"
   }
 }
